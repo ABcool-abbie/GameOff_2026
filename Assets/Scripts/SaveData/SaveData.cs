@@ -38,6 +38,7 @@ public class SaveData
 
     public int day;
     public int san;
+    public string playerName; //BBR: add a name of player
     public List<DayRecord> records = new();
     public List<BookUnlock> bookUnlocks;
 
@@ -49,6 +50,7 @@ public class SaveData
         {
             day = 0,
             san = config.SanInit,
+            playerName = "",
             records = new(),
             bookUnlocks = new(),
         };

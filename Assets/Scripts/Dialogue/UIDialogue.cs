@@ -22,6 +22,8 @@ public class UIDialogue : MonoBehaviour, IPointerClickHandler
     [SerializeField] int debugDay;
 
     [SerializeField] DialogConfig dialogCoffee;
+    [SerializeField] PlayerName nameInput; //BBR
+
 
     DialogConfig _config;
     private TweenerCore<string, string, StringOptions> _curTween;
@@ -95,8 +97,16 @@ public class UIDialogue : MonoBehaviour, IPointerClickHandler
         {
             var dialog = dialogConfig.dialogs[iSpeaker];
 
+            if (dialog.Speaker == ASK_NAME)
+            {
+                if (nameInput != null) yield return nameInput.Ask();
+                _isContinue = false; 
+                iSpeaker++;
+                continue;
+            }
+
             int iMessage = 0;
-            txtSpeaker.text = dialog.Speaker;
+            txtSpeaker.text = Fill(dialog.Speaker);
             txtSpeaker.enabled = !string.IsNullOrWhiteSpace(dialog.Speaker);
 
             txtMessage.text = "";
@@ -107,7 +117,7 @@ public class UIDialogue : MonoBehaviour, IPointerClickHandler
             while(iMessage < dialog.Speaches.Length)
             {
                 RefreshImageCharacter(imageCharacter, iMessage, dialog);
-                var msg = dialog.Speaches[iMessage];
+                var msg = Fill(dialog.Speaches[iMessage]); ;
                 var tweenTime = msg.Split(' ').Length * PER_TEXT_DURATION;
                 _curTween = DOTween.To(()=>"", x => txtMessage.text = x,  msg, tweenTime).SetEase(Ease.Linear);
                 yield return _curTween.WaitForCompletion();
@@ -140,4 +150,19 @@ public class UIDialogue : MonoBehaviour, IPointerClickHandler
     {
         ContinueDialogue();
     }
+
+    #region BBR: NAME
+    const string ASK_NAME = "{ask_name}";
+    const string PLAYER = "{player}";
+
+    string Fill(string text)
+    {
+        if (string.IsNullOrEmpty(text)) return text;
+        var data = SaveDataContainer.Instance.CurrentData;
+        string name = data != null && !string.IsNullOrEmpty(data.playerName) ? data.playerName : "You";
+        return text.Replace(PLAYER, name);
+    }
+
+    #endregion
 }
+
