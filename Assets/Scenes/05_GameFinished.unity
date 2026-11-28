@@ -611,6 +611,30 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3313958610632590382, guid: 58adb60424d77c946810173a9de96719, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 2d219e066da2285418bcd304d14192d9, type: 2}
+    - target: {fileID: 3313958610632590382, guid: 58adb60424d77c946810173a9de96719, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 4769862640622790101, guid: 2d219e066da2285418bcd304d14192d9, type: 2}
+    - target: {fileID: 3313958610632590382, guid: 58adb60424d77c946810173a9de96719, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7692933798360882597, guid: 58adb60424d77c946810173a9de96719, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 2d219e066da2285418bcd304d14192d9, type: 2}
+    - target: {fileID: 7692933798360882597, guid: 58adb60424d77c946810173a9de96719, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 4769862640622790101, guid: 2d219e066da2285418bcd304d14192d9, type: 2}
+    - target: {fileID: 7692933798360882597, guid: 58adb60424d77c946810173a9de96719, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8013937971219117702, guid: 58adb60424d77c946810173a9de96719, type: 3}
       propertyPath: m_Name
       value: UIDialogue_GameFinished
