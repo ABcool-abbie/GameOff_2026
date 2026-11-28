@@ -2458,6 +2458,10 @@ PrefabInstance:
       propertyPath: bookPanel
       value: 
       objectReference: {fileID: 1252861480}
+    - target: {fileID: 1278296810531739362, guid: a94adb15b9e0d3a4abc1002a4848ed9b, type: 3}
+      propertyPath: m_text
+      value: ARCHIVE
+      objectReference: {fileID: 0}
     - target: {fileID: 2174082297376050658, guid: a94adb15b9e0d3a4abc1002a4848ed9b, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -2521,6 +2525,10 @@ PrefabInstance:
     - target: {fileID: 4429857319710895621, guid: a94adb15b9e0d3a4abc1002a4848ed9b, type: 3}
       propertyPath: m_Name
       value: UIMainMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 4433660411173738024, guid: a94adb15b9e0d3a4abc1002a4848ed9b, type: 3}
+      propertyPath: m_text
+      value: CONTINUE
       objectReference: {fileID: 0}
     - target: {fileID: 6103268294357430745, guid: a94adb15b9e0d3a4abc1002a4848ed9b, type: 3}
       propertyPath: m_AnchorMax.y
@@ -2617,6 +2625,10 @@ PrefabInstance:
     - target: {fileID: 6227884832866368536, guid: a94adb15b9e0d3a4abc1002a4848ed9b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6567834116820495065, guid: a94adb15b9e0d3a4abc1002a4848ed9b, type: 3}
+      propertyPath: m_text
+      value: CREDITS
       objectReference: {fileID: 0}
     - target: {fileID: 8288644659951690185, guid: a94adb15b9e0d3a4abc1002a4848ed9b, type: 3}
       propertyPath: m_AnchorMax.y
