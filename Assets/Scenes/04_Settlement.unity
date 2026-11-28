@@ -807,6 +807,18 @@ PrefabInstance:
       propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5263515324552763468, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5263515324552763468, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5263515324552763468, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: spriteRendererBG
       value: 
