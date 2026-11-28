@@ -42,7 +42,7 @@ public class UISettlement : MonoBehaviour
         if (data == null)
         {
             data = SaveDataContainer.Instance.LoadOrNewCurrentData(0, true);
-            data.Result = GameProgress.GameProgressState.ResultSuccess;
+            data.Result = GameProgress.GameProgressState._Finished;
             data.day = 7;
         }
 
@@ -56,11 +56,15 @@ public class UISettlement : MonoBehaviour
         };
         txtStatusSub.text = SaveDataContainer.Instance.CurrentData.Result switch
         {
-            GameProgress.GameProgressState.ResultSuccess => strSubSuccess,
             GameProgress.GameProgressState.ResultRanOutOfSan => strSubRanOutOfSan,
             GameProgress.GameProgressState.ResultDeadOfFish => strSubDeadOfFish,
             _ => "Undefined",
         };
+        if (SaveDataContainer.Instance.CurrentData.Result == GameProgress.GameProgressState.ResultSuccess)
+        {
+            txtStatusSub.text = SaveDataContainer.Instance.CurrentData.day == GameConfigContainer.Instance.Config.dayConfigs.Count() 
+                ? strSubSuccess : "";
+        }
 
         int idxStatus = Mathf.Clamp(SaveDataContainer.Instance.CurrentData.san, 0, sprites.Length - 1);
         imgStatus.sprite = sprites[idxStatus];
@@ -99,7 +103,7 @@ public class UISettlement : MonoBehaviour
             for (int i=0; i< record.monsiterTypes.Count; ++i)
             {
                 var instance = GameObject.Instantiate(itemEventPrefab, itemEventPrefab.transform.parent);
-                instance.Refresh(record.monsiterTypes[i], record.monisterIdxBehaviourSolveds[i]);
+                instance.Refresh(record.monsiterTypes[i], record.monisterIdxBehaviourAppears[i]);
                 instance.gameObject.SetActive(true);
             }
         }

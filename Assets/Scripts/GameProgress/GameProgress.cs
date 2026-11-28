@@ -277,9 +277,9 @@ public class GameProgress : SingletonBehaviour<GameProgress>
             State = GameProgressState._Finished;
     }
 
-    internal void OnSolveEvent(MonsterConfig config, int idxBehaviour)
+    internal void OnAppearEvent(MonsterConfig config, int idxBehaviour)
     {
         SaveDataContainer.Instance.CurrentData.records[Day].monsiterTypes.Add(config.code);
-        SaveDataContainer.Instance.CurrentData.records[Day].monisterIdxBehaviourSolveds.Add(idxBehaviour);
+        SaveDataContainer.Instance.CurrentData.records[Day].monisterIdxBehaviourAppears.Add(idxBehaviour);
     }
 }

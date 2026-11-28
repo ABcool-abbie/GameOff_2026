@@ -9,21 +9,21 @@ public class SaveData
     public struct DayRecord
     {
         public List<string> monsiterTypes;
-        public List<int> monisterIdxBehaviourSolveds;
+        public List<int> monisterIdxBehaviourAppears;
 
         internal static DayRecord Create()
         {
             return new DayRecord
             {
                 monsiterTypes = new(),
-                monisterIdxBehaviourSolveds = new(),
+                monisterIdxBehaviourAppears = new(),
             };
         }
 
         internal void Clear()
         {
             monsiterTypes.Clear();
-            monisterIdxBehaviourSolveds.Clear();
+            monisterIdxBehaviourAppears.Clear();
         }
     }
 

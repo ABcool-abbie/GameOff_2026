@@ -104,6 +104,8 @@ public class Monster : MonoBehaviour
         instance.goBehaviour1.Unwrap()?.SetActive(instance._idxBehaviour == 1);
         instance.goBehaviour2.Unwrap()?.SetActive(instance._idxBehaviour == 2);
 
+        instance._game.OnAppearEvent(instance._config, instance._idxBehaviour);
+
         instance.OnTankStateChanged(instance._tank);
 
         return instance;
@@ -127,9 +129,9 @@ public class Monster : MonoBehaviour
         State = MonsterState.Escape;
         _escapeVel = new Vector2(UnityEngine.Random.Range(-1f, 1f), UnityEngine.Random.Range(-1f, 1f)).normalized;
 
-        goBehaviour0.Unwrap()?.GetComponent<ParticleSystem>().Stop();
-        goBehaviour1.Unwrap()?.GetComponent<ParticleSystem>().Stop();
-        goBehaviour2.Unwrap()?.GetComponent<ParticleSystem>().Stop();
+        goBehaviour0.Unwrap()?.GetComponent<ParticleSystem>().Unwrap()?.Stop();
+        goBehaviour1.Unwrap()?.GetComponent<ParticleSystem>().Unwrap()?.Stop();
+        goBehaviour2.Unwrap()?.GetComponent<ParticleSystem>().Unwrap()?.Stop();
 
         spriteRenderer.DOFade(0f, 1f).OnComplete(() =>
         {
@@ -159,7 +161,6 @@ public class Monster : MonoBehaviour
                 if (_solvedTime <= 0f)
                 {
                     _solvedTime = 0f;
-                    _game.OnSolveEvent(_config, _idxBehaviour);
                     SetStateEscape();
                 }
             }

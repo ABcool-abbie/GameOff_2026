@@ -70,9 +70,11 @@ public class UIDialogue : MonoBehaviour, IPointerClickHandler
 
         yield return StartOneDialog(_config);
 
-        yield return new WaitForSeconds(1f);
-
-        yield return StartOneDialog(dialogCoffee);
+        if (SaveDataContainer.Instance.CurrentData.day > 0)
+        {
+            yield return new WaitForSeconds(1f);
+            yield return StartOneDialog(dialogCoffee);
+        }
 
         _hasDialogue = false;
         container.gameObject.SetActive(false);
