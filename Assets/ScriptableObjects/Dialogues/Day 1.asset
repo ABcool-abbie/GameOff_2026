@@ -20,9 +20,12 @@ MonoBehaviour:
   - Speaker: 
     Speaches:
     - "Welcome, welcome! I\u2019ll be your receptionist today. You can call me \u25A0\u25A0."
+    SpriteIdxes: 00000000
+  - Speaker: "\u25A0\u25A0"
+    Speaches:
     - "Have a seat. Here\u2019s your contract."
     - "You\u2019re applying for the night shift, correct?"
-    SpriteIdxes: 000000000000000000000000
+    SpriteIdxes: 0100000001000000
   - Speaker: You
     Speaches:
     - "That\u2019s right. Although, I couldn\u2019t find this aquarium on the map\u2026
@@ -39,13 +42,13 @@ MonoBehaviour:
   - Speaker: You
     Speaches:
     - "So, just to make sure\u2026 The probation period is seven days, and the salary
-      is \u25A1\u25A1? Is the pay really that good?"
+      is \u25A0\u25A0\u25A0\u25A0? Is the pay really that good?"
     SpriteIdxes: 
   - Speaker: "\u25A0\u25A0"
     Speaches:
     - "Of course. After all, it\u2019s practically nothing compared to the cost of
       food supplies."
-    SpriteIdxes: 00000000
+    SpriteIdxes: 02000000
   - Speaker: You
     Speaches:
     - "Hahahaha! You\u2019re quite funny."

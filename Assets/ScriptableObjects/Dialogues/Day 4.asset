@@ -20,7 +20,7 @@ MonoBehaviour:
   - Speaker: "\u25A0\u25A0"
     Speaches:
     - After your night shift ends. We work in rotating shifts.
-    SpriteIdxes: 00000000
+    SpriteIdxes: 01000000
   - Speaker: You
     Speaches:
     - Is the day shift easier?

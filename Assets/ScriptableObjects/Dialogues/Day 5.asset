@@ -21,7 +21,7 @@ MonoBehaviour:
   - Speaker: "\u25A0\u25A0"
     Speaches:
     - "Who knows? But it seems they\u2019ve taken quite a liking to you."
-    SpriteIdxes: 00000000
+    SpriteIdxes: 02000000
   - Speaker: You
     Speaches:
     - "Really? Aside from feeling a little exhausted from working night shifts, I
@@ -43,4 +43,4 @@ MonoBehaviour:
     - "(The receptionist\u2019s smile slowly fades.) "
     - "\u2026"
     - "Thank you. You\u2019re quite nice yourself."
-    SpriteIdxes: 000000000000000000000000
+    SpriteIdxes: 020000000200000001000000

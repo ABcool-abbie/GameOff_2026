@@ -1686,6 +1686,27 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 94074241688535080, guid: b178162e455a3c74caffc9b017bd2a84, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 94074241688535080, guid: b178162e455a3c74caffc9b017bd2a84, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 94074241688535080, guid: b178162e455a3c74caffc9b017bd2a84, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 94074241688535080, guid: b178162e455a3c74caffc9b017bd2a84, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1558746315193326058, guid: b178162e455a3c74caffc9b017bd2a84, type: 3}
+      propertyPath: m_text
+      value: "<b>Fish Light:</b> \n<color=#33FF4D>Green</color> = healthy. \n<color=#FF8C00>Flashing
+        orange</color> = fish are hurt."
+      objectReference: {fileID: 0}
     - target: {fileID: 1854465814804608044, guid: b178162e455a3c74caffc9b017bd2a84, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -1766,9 +1787,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2124962835065924476, guid: b178162e455a3c74caffc9b017bd2a84, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 365
+      objectReference: {fileID: 0}
     - target: {fileID: 5068610726663880869, guid: b178162e455a3c74caffc9b017bd2a84, type: 3}
       propertyPath: m_Name
       value: UIDialogue
+      objectReference: {fileID: 0}
+    - target: {fileID: 6839153354181614344, guid: b178162e455a3c74caffc9b017bd2a84, type: 3}
+      propertyPath: m_text
+      value: "<b>Anomaly Light:</b> \n<color=#3399FF>Blue</color> = clear. <color=#FF3333>Flashing
+        red</color> = act now. \n<color=#3399FF>Flashing blue</color> = it's working."
+      objectReference: {fileID: 0}
+    - target: {fileID: 6839153354181614344, guid: b178162e455a3c74caffc9b017bd2a84, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 4
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
