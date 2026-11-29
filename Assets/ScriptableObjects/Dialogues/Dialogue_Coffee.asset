@@ -13,11 +13,11 @@ MonoBehaviour:
   m_Name: Dialogue_Coffee
   m_EditorClassIdentifier: Assembly-CSharp::DialogConfig
   dialogs:
-  - Speaker: 
+  - Speaker: "\u25A0\u25A0"
     Speaches:
     - You look a little worn out. How about a cup of coffee?
     SpriteIdxes: 03000000
-  - Speaker: Me
+  - Speaker: You
     Speaches:
     - '[Narration] You drink the coffee. Your nerves finally begin to relax.'
     SpriteIdxes: 

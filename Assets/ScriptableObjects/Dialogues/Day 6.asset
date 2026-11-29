@@ -13,17 +13,17 @@ MonoBehaviour:
   m_Name: Day 6
   m_EditorClassIdentifier: Assembly-CSharp::DialogConfig
   dialogs:
-  - Speaker: Me
+  - Speaker: You
     Speaches:
     - "I\u2019ve been having some back and leg pain lately."
     SpriteIdxes: 
-  - Speaker: 
+  - Speaker: "\u25A0\u25A0"
     Speaches:
     - "Maybe you\u2019ve been a little too tense lately. All that work must be catching
       up with you. Once you\u2019re officially hired, you can take two days off before
       your next shift!"
     SpriteIdxes: 00000000
-  - Speaker: Me
+  - Speaker: You
     Speaches:
     - "Now that\u2019s something to look forward to!"
     SpriteIdxes: 

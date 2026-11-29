@@ -13,15 +13,15 @@ MonoBehaviour:
   m_Name: Day 3
   m_EditorClassIdentifier: Assembly-CSharp::DialogConfig
   dialogs:
-  - Speaker: 
+  - Speaker: "\u25A0\u25A0"
     Speaches:
     - How are you feeling today?
     SpriteIdxes: 00000000
-  - Speaker: Me
+  - Speaker: You
     Speaches:
     - "I\u2019m starting to find this job interesting."
     SpriteIdxes: 
-  - Speaker: 
+  - Speaker: "\u25A0\u25A0"
     Speaches:
     - Oh? Then things are about to get even more interesting. I look forward to seeing
       how you do.

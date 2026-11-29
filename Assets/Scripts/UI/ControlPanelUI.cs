@@ -15,6 +15,9 @@ public class ControlPanelUI : MonoBehaviour
     [SerializeField] private Button feedButton;
     [SerializeField] private Button soundButton;
     [SerializeField] private Button lightButton;
+    [SerializeField] private Image soundImage;
+    [SerializeField] private Sprite soundOnSprite; 
+    [SerializeField] private Sprite soundOffSprite;
 
     [Header("Light Sprites")]
     [SerializeField] private Image lightImage;
@@ -154,6 +157,7 @@ public class ControlPanelUI : MonoBehaviour
         oxygenSlider.SetValueWithoutNotify((int)current.Oxygen);
 
         SetSprite(lightImage, current.LightOn, lightOnSprite, lightOffSprite);
+        SetSprite(soundImage, current.SoundOn, soundOnSprite, soundOffSprite);
     }
 
     private void SetSprite(Image image, bool on, Sprite onSprite, Sprite offSprite)

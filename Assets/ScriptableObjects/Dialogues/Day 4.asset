@@ -13,23 +13,23 @@ MonoBehaviour:
   m_Name: Day 4
   m_EditorClassIdentifier: Assembly-CSharp::DialogConfig
   dialogs:
-  - Speaker: Me
+  - Speaker: You
     Speaches:
     - "I\u2019ve been wondering\u2026 What are your working hours?"
     SpriteIdxes: 
-  - Speaker: 
+  - Speaker: "\u25A0\u25A0"
     Speaches:
     - After your night shift ends. We work in rotating shifts.
     SpriteIdxes: 00000000
-  - Speaker: Me
+  - Speaker: You
     Speaches:
     - Is the day shift easier?
     SpriteIdxes: 
-  - Speaker: 
+  - Speaker: "\u25A0\u25A0"
     Speaches:
     - "It\u2019s cheaper."
     SpriteIdxes: 00000000
-  - Speaker: Me
+  - Speaker: You
     Speaches:
     - Oh. I see.
     SpriteIdxes: 

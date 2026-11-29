@@ -13,15 +13,15 @@ MonoBehaviour:
   m_Name: Day_Finished
   m_EditorClassIdentifier: Assembly-CSharp::DialogConfig
   dialogs:
-  - Speaker: 
+  - Speaker: "\u25A0\u25A0"
     Speaches:
     - Congratulations! You've passed your probation period!
     SpriteIdxes: 00000000
-  - Speaker: Me
+  - Speaker: You
     Speaches:
     - Wow! That's amazing! My high-paying job!
     SpriteIdxes: 
-  - Speaker: 
+  - Speaker: "\u25A0\u25A0"
     Speaches:
     - Let's keep coexisting pleasantly. Now, would you like a cup of coffee?
     SpriteIdxes: 02000000
