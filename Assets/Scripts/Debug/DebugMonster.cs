@@ -5,11 +5,28 @@ public class DebugMonster : MonoBehaviour
 {
     [SerializeField] private GameProgress game;
     [SerializeField] private MonsterConfig[] monsters;
-    [SerializeField] private Rect area = new Rect(160, 10, 240, 100);
+    [SerializeField] private float attackDelay = 60f;
+    [SerializeField] private Rect area = new Rect(160, 10, 300, 200);
 
     private int monsterIndex;
     private int behaviour;
     private readonly List<Monster> spawned = new List<Monster>();
+    private readonly List<float> attackTimes = new List<float>();
+
+    private void Update()
+    {
+        for (int i = spawned.Count - 1; i >= 0; i--)
+        {
+            Monster m = spawned[i];
+            if (m == null || !m.gameObject.activeInHierarchy)
+            {
+                spawned.RemoveAt(i);
+                attackTimes.RemoveAt(i);
+                continue;
+            }
+            m.Tick(Time.time, attackTimes[i]);
+        }
+    }
 
     private void OnGUI()
     {
@@ -36,9 +53,18 @@ public class DebugMonster : MonoBehaviour
         if (GUILayout.Button("Cancel (" + spawned.Count + ")")) CancelAll();
         GUILayout.EndHorizontal();
 
+        for (int i = 0; i < spawned.Count; i++)
+        {
+            Monster m = spawned[i];
+            if (m == null) continue;
+            string tank = m.Tank != null ? m.Tank.name : "?";
+            string solving = m.IsSolving ? $"SOLVING {m.SolveProgress:P0}" : "not solved";
+            float left = Mathf.Max(0f, attackTimes[i] - Time.time);
+            GUILayout.Label($"{m.BehaviourType} @ {tank}: {solving}, attack in {left:0}s");
+        }
+
         GUILayout.EndArea();
     }
-
 
     [ContextMenu("Spawn")]
     private void SpawnFromMenu()
@@ -50,7 +76,9 @@ public class DebugMonster : MonoBehaviour
     {
         if (game == null || monster == null) return;
         Monster m = Monster.Spawn(game, monster, behaviour);
-        if (m != null) spawned.Add(m);
+        if (m == null) return;
+        spawned.Add(m);
+        attackTimes.Add(Time.time + attackDelay);
     }
 
     [ContextMenu("Cancel All")]
@@ -63,6 +91,6 @@ public class DebugMonster : MonoBehaviour
             Destroy(m.gameObject);
         }
         spawned.Clear();
+        attackTimes.Clear();
     }
-
 }

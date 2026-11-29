@@ -22,8 +22,8 @@ public class SaveData
 
         internal void Clear()
         {
-            monsiterTypes.Clear();
-            monisterIdxBehaviourAppears.Clear();
+            monsiterTypes?.Clear();
+            monisterIdxBehaviourAppears?.Clear();
         }
     }
 

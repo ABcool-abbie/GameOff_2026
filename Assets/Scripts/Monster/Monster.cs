@@ -280,6 +280,7 @@ public class Monster : MonoBehaviour
         //    _solved = true;
         //}
         _solved = solveCount == totalSolveCount;
+        //Debug.Log($"[{name}] solve {solveCount}/{totalSolveCount}, oxygen {tankState.Oxygen}, viewing {tankState.Viewing}");
         //BBR: keep it in sync both way
     }
 

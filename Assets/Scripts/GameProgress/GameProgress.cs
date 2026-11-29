@@ -279,7 +279,19 @@ public class GameProgress : SingletonBehaviour<GameProgress>
 
     internal void OnAppearEvent(MonsterConfig config, int idxBehaviour)
     {
-        SaveDataContainer.Instance.CurrentData.records[Day].monsiterTypes.Add(config.code);
-        SaveDataContainer.Instance.CurrentData.records[Day].monisterIdxBehaviourAppears.Add(idxBehaviour);
+        // BBR: stats must never break Monster.Spawn -> check first
+        if (config == null || SaveDataContainer.Instance.CurrentData == null) return;
+        SaveData data = SaveDataContainer.Instance.CurrentData;
+
+        if (data.records == null) data.records = new();
+        while (data.records.Count <= Day) data.records.Add(SaveData.DayRecord.Create());
+
+        SaveData.DayRecord record = data.records[Day];
+        if (record.monsiterTypes == null) record.monsiterTypes = new();
+        if (record.monisterIdxBehaviourAppears == null) record.monisterIdxBehaviourAppears = new();
+
+        record.monsiterTypes.Add(config.code);
+        record.monisterIdxBehaviourAppears.Add(idxBehaviour);
+        data.records[Day] = record;
     }
 }
