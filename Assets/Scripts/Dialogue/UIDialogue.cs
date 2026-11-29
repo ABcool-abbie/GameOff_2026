@@ -32,13 +32,6 @@ public class UIDialogue : MonoBehaviour, IPointerClickHandler
     private bool _isContinue;
     private bool _hasDialogue;
 
-    [Serializable]
-    public struct TutorialConfig
-    {
-        public Sprite sprite;
-        public string text;
-    }
-    [SerializeField] TutorialConfig[] tutorials;
     [SerializeField] RectTransform rectTutorials;
 
     void Start()
