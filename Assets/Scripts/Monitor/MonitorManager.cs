@@ -21,6 +21,7 @@ public class MonitorManager : MonoBehaviour
     public int CurrentCameraIndex => currentView - 1; 
 
     public event Action<int> ViewChanged;
+    public bool InputLocked { get; set; }
     #endregion
 
     private void Start()
@@ -30,7 +31,7 @@ public class MonitorManager : MonoBehaviour
 
     private void Update()
     {
-        if (PauseHelper.IsPaused) return;
+        if (PauseHelper.IsPaused || InputLocked) return;
 
         var keyboard = Keyboard.current;
         if (keyboard == null) return;

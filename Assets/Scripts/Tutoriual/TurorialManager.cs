@@ -1,7 +1,6 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using static UnityEngine.Rendering.DebugUI;
 
 public class TurorialManager : MonoBehaviour
 {
@@ -41,7 +40,6 @@ public class TurorialManager : MonoBehaviour
 
     #region STATE
     private bool started;
-    private bool fed;
     #endregion
 
     private void Awake()
@@ -66,6 +64,8 @@ public class TurorialManager : MonoBehaviour
         PauseHelper.Resume(this);
         if (bookUI != null) bookUI.PagingLocked = false;
         if (BookToggle.HasInstance) BookToggle.Instance.Locked = false;
+        if (monitorManager != null) monitorManager.InputLocked = false;
+
     }
 
     #region TRIGGER
@@ -109,13 +109,25 @@ public class TurorialManager : MonoBehaviour
 
         //1. show goldfish
         int camera = System.Array.IndexOf(tanks, tank);
-        if (camera >= 0 && monitorManager != null) monitorManager.ShowCamera(camera);
+
+        if (monitorManager != null)
+        {
+            monitorManager.InputLocked = true;
+            if (camera >= 0) monitorManager.ShowCamera(camera);
+        }
+
 
         //2. player need to look at it move move
         yield return new WaitForSeconds(delayBeforePause);
-        if (monster == null || monster.State != MonsterState.Wondering) yield break;
+        if (monster == null || monster.State != MonsterState.Wondering)
+        {
+            if (monitorManager != null) monitorManager.InputLocked = false;
+            yield break;
+        }
 
         //3. Pause
+        if (BookToggle.IsOpen) BookToggle.Instance.Close();
+        if (camera >= 0 && monitorManager != null) monitorManager.ShowCamera(camera);
         PauseHelper.Pause(this);
 
         yield return Step(introText, null, null);
@@ -145,11 +157,8 @@ public class TurorialManager : MonoBehaviour
         yield return Step(temperatureText, temperatureSlider,
             () => tank.Temperature == targetTemperature && MouseReleased());
 
-        //8. ask to feed
-        fed = false;
-        tank.Fed += OnFed;
+        //8. ask to play sound
         yield return Step(soundText, soundButton, () => tank.SoundOn);
-        tank.Fed -= OnFed;
 
         //9. show the lamp
         PauseHelper.Resume(this);
@@ -176,6 +185,7 @@ public class TurorialManager : MonoBehaviour
         spotlight.Hide();
         SetPrompt("");
         PauseHelper.Resume(this);
+        if (monitorManager != null) monitorManager.InputLocked = false;
     }
 
     private IEnumerator Step(string text, RectTransform highlight, System.Func<bool> done)
@@ -202,7 +212,6 @@ public class TurorialManager : MonoBehaviour
         return Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame;
     }
 
-    private void OnFed(TankState t) => fed = true;
 
     private void UnlockBothLines(Monster monster)
     {
