@@ -19,8 +19,9 @@ MonoBehaviour:
     SpriteIdxes: 
   - Speaker: 
     Speaches:
-    - "Welcome, welcome! I\u2019ll be your receptionist today. You can call me \u25A0\u25A0."
-    SpriteIdxes: 00000000
+    - "Welcome, welcome! I\u2019ll be your receptionist today. "
+    - "You can call me \u25A0\u25A0."
+    SpriteIdxes: 0000000000000000
   - Speaker: "\u25A0\u25A0"
     Speaches:
     - "Have a seat. Here\u2019s your contract."
@@ -53,3 +54,8 @@ MonoBehaviour:
     Speaches:
     - "Hahahaha! You\u2019re quite funny."
     SpriteIdxes: 
+  - Speaker: "\u25A0\u25A0"
+    Speaches:
+    - "\u2026"
+    - "If everything looks good, just sign here. I\u2019ll show you around."
+    SpriteIdxes: 0100000002000000

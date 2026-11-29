@@ -17,7 +17,7 @@ MonoBehaviour:
     Speaches:
     - You look a little worn out. How about a cup of coffee?
     SpriteIdxes: 03000000
-  - Speaker: You
+  - Speaker: 
     Speaches:
-    - '[Narration] You drink the coffee. Your nerves finally begin to relax.'
+    - You drink the coffee. Your nerves finally begin to relax.
     SpriteIdxes: 

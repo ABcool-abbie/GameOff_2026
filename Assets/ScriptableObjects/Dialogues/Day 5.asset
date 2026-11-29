@@ -40,7 +40,6 @@ MonoBehaviour:
     SpriteIdxes: 
   - Speaker: "\u25A0\u25A0"
     Speaches:
-    - "(The receptionist\u2019s smile slowly fades.) "
     - "\u2026"
     - "Thank you. You\u2019re quite nice yourself."
-    SpriteIdxes: 020000000200000001000000
+    SpriteIdxes: 0100000002000000
