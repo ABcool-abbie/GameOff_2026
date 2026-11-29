@@ -11,6 +11,8 @@ using UnityEngine.UI;
 
 public class UIDialogue : MonoBehaviour, IPointerClickHandler
 {
+    const float FADE_DURATION = 0.2f;
+
     [SerializeField] CanvasGroup canvasGroup;
     [SerializeField] RectTransform container;
     [SerializeField] TextMeshProUGUI txtSpeaker;
@@ -30,10 +32,21 @@ public class UIDialogue : MonoBehaviour, IPointerClickHandler
     private bool _isContinue;
     private bool _hasDialogue;
 
+    [Serializable]
+    public struct TutorialConfig
+    {
+        public Sprite sprite;
+        public string text;
+    }
+    [SerializeField] TutorialConfig[] tutorials;
+    [SerializeField] RectTransform rectTutorials;
+
     void Start()
     {
         container.gameObject.SetActive(false);
 
+        if (SaveDataContainer.Instance.CurrentData == null)
+            SaveDataContainer.Instance.LoadOrNewCurrentData(0, true);
         int day = SaveDataContainer.Instance.CurrentData?.day ?? 0;
 
 #if DEBUG
@@ -41,6 +54,11 @@ public class UIDialogue : MonoBehaviour, IPointerClickHandler
             day = debugDay;
 #endif
         day = Mathf.Clamp(day, 0, GameConfigContainer.Instance.Config.dayConfigs.Length - 1);
+
+        for (int i=0; i<rectTutorials.childCount; ++i)
+        {
+            rectTutorials.GetChild(i).gameObject.SetActive(false);
+        }
 
         StartDialogue(GameConfigContainer.Instance.Config.dayConfigs[day].DialogConfig);
     }
@@ -77,6 +95,23 @@ public class UIDialogue : MonoBehaviour, IPointerClickHandler
             yield return new WaitForSeconds(1f);
             yield return StartOneDialog(dialogCoffee);
         }
+        else
+        {
+            yield return canvasGroup.DOFade(1f, FADE_DURATION).WaitForCompletion();
+
+            int cnt = rectTutorials.childCount;
+            for (int i=0; i<cnt; ++i)
+            {
+                var inst = rectTutorials.GetChild(i).gameObject;
+                inst.SetActive(true);
+                yield return new WaitForSeconds(0.5f);
+                yield return new WaitUntil(()=>_isContinue);
+                _isContinue = false;
+                inst.Unwrap()?.SetActive(false);
+            }
+
+            yield return canvasGroup.DOFade(1f, FADE_DURATION).WaitForCompletion();
+        }
 
         _hasDialogue = false;
         container.gameObject.SetActive(false);
@@ -89,7 +124,6 @@ public class UIDialogue : MonoBehaviour, IPointerClickHandler
 
     IEnumerator StartOneDialog(DialogConfig dialogConfig)
     {
-        const float FADE_DURATION = 0.2f;
         const float PER_TEXT_DURATION = 0.2f;
 
         int iSpeaker = 0;
@@ -130,6 +164,8 @@ public class UIDialogue : MonoBehaviour, IPointerClickHandler
             }
 
             yield return canvasGroup.DOFade(0f, FADE_DURATION).WaitForCompletion();
+            txtSpeaker.text = "";
+            txtMessage.text = "";
 
             iSpeaker++;
         }
