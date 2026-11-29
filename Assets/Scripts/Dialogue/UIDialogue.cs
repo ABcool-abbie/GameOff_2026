@@ -91,6 +91,7 @@ public class UIDialogue : MonoBehaviour, IPointerClickHandler
             SaveDataContainer.Instance.CurrentData.san = Mathf.Min(
                 SaveDataContainer.Instance.CurrentData.san + 2, 
                 GameConfigContainer.Instance.Config.SanInit);
+            SaveDataContainer.Instance.SaveCurrentData(); //BBR: +SAN asap
         }
         else
         {

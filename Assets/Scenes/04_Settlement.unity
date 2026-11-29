@@ -836,7 +836,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3643374689651573820, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0.000015258789
+      value: 0.000045776367
       objectReference: {fileID: 0}
     - target: {fileID: 4100648615717500389, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -927,6 +927,14 @@ PrefabInstance:
       propertyPath: spriteRendererResultBG
       value: 
       objectReference: {fileID: 862453991}
+    - target: {fileID: 7335352389156937054, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 726.8908
+      objectReference: {fileID: 0}
+    - target: {fileID: 7335352389156937054, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -502.14474
+      objectReference: {fileID: 0}
     - target: {fileID: 8115979476206200243, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: m_SizeDelta.x
       value: 605.22
