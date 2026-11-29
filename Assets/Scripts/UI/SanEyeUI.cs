@@ -26,6 +26,8 @@ public class SanEyeUI : MonoBehaviour
     [SerializeField] private float bigStrength;
     [SerializeField] private int bigVibrato;
     [SerializeField] private float bigPunchScale;
+
+    [SerializeField] private AudioSource dropSound;
     #endregion
 
     #region STATE
@@ -66,6 +68,8 @@ public class SanEyeUI : MonoBehaviour
             eyeImage.sprite = stages[index].eye;
 
         if (!dropped) return;
+
+        if (dropSound != null) dropSound.Play();
 
         if (stageChanged)
             PlayBigShake();
