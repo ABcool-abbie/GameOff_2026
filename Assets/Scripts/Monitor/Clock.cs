@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using static UnityEngine.InputSystem.LowLevel.InputStateHistory;
 
 [RequireComponent(typeof(TMP_Text))]
 public class Clock : MonoBehaviour
@@ -44,8 +45,6 @@ public class Clock : MonoBehaviour
         int hour12 = hour24 % 12 == 0 ? 12 : hour24 % 12;
         string ampm = hour24 % 24 < 12 ? "AM" : "PM";
 
-        label.text = showMinutes
-            ? $"{hour12}:{minute:00} {ampm}"
-            : $"{hour12} {ampm}";
+        label.text = $"<mspace=0.6em>{hour12:00}:{minute:00}</mspace> {ampm}";
     }
 }
