@@ -65,8 +65,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'The controls on the left adjust the temperature. From top to bottom: Extremely
-    Cold, Cold, Normal, Warm, and Hot.'
+  m_text: 'The controls on the left adjust the temperature. From top to bottom: Hot,
+    Warm, Normal, Cold and Extremely Cold.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2d219e066da2285418bcd304d14192d9, type: 2}
   m_sharedMaterial: {fileID: 4769862640622790101, guid: 2d219e066da2285418bcd304d14192d9, type: 2}
@@ -1609,21 +1609,6 @@ MonoBehaviour:
   debugDay: 0
   dialogCoffee: {fileID: 11400000, guid: 1b39182f9252e8c41969597d512ed945, type: 2}
   nameInput: {fileID: 0}
-  tutorials:
-  - sprite: {fileID: 3123334316633415131, guid: 0fbd9deec63c2ef4cb3da39b7c50cf6b, type: 3}
-    text: You can press A and D to switch between screens.
-  - sprite: {fileID: 2744102700904003797, guid: 768c59b26b049a04b99c9067fc624eb2, type: 3}
-    text: 'The controls on the left adjust the temperature. From top to bottom: Extremely
-      Cold, Cold, Normal, Warm, and Hot.'
-  - sprite: {fileID: 5313325091670347292, guid: a2071a09bc305364f8bf0b96b15d1375, type: 3}
-    text: 'The slider on the right controls the oxygen level. From bottom to top:
-      High Oxygen, Normal Oxygen, and Reduced Oxygen.'
-  - sprite: {fileID: 8030253149090051490, guid: 344709b6f6f4afb4a8f60104cff266be, type: 3}
-    text: The leftmost button is for feeding. The second button controls the noise.
-      The switch on the right turns the lights on and off.
-  - sprite: {fileID: 3811481354425484577, guid: f94b07086744e1a4e8186c4f8c954607, type: 3}
-    text: "Press Shift to activate night vision. It\u2019ll help you spot certain
-      unusual events."
   rectTutorials: {fileID: 1167344345593187983}
 --- !u!225 &8888815412674479058
 CanvasGroup:
