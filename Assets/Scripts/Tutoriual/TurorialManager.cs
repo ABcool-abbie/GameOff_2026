@@ -35,6 +35,7 @@ public class TurorialManager : MonoBehaviour
     [SerializeField, TextArea] private string lampText;
     [SerializeField, TextArea] private string rulesText;
     [SerializeField, TextArea] private string soundOffText;
+    [SerializeField, TextArea] private string tempNormalText;
     [SerializeField, TextArea] private string goodLuckText;
     #endregion
 
@@ -158,8 +159,16 @@ public class TurorialManager : MonoBehaviour
         yield return new WaitForSeconds(1f);
         PauseHelper.Pause(this);
 
+        //10. ask to set back to normal
         yield return Step(rulesText, null, null);
+
+        ////sound normal
         yield return Step(soundOffText, soundButton, () => !tank.SoundOn);
+
+        ////temp normal
+        yield return Step(tempNormalText, temperatureSlider,
+            () => tank.Temperature == TemperatureLevel.Normal && MouseReleased());
+
         yield return Step(goodLuckText, null, null);
 
         //Done
