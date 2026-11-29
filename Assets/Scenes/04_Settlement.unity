@@ -787,7 +787,8 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1342724405585067870, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: m_text
-      value: The sun is up. They're quiet... for now...
+      value: "Welcome to the night shift\u2026Someday, someone new will read your
+        notes..."
       objectReference: {fileID: 0}
     - target: {fileID: 1342724405585067870, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: m_lineSpacing
