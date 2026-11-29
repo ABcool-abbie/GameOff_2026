@@ -87,6 +87,10 @@ public class UIDialogue : MonoBehaviour, IPointerClickHandler
         {
             yield return new WaitForSeconds(1f);
             yield return StartOneDialog(dialogCoffee);
+
+            SaveDataContainer.Instance.CurrentData.san = Mathf.Min(
+                SaveDataContainer.Instance.CurrentData.san + 2, 
+                GameConfigContainer.Instance.Config.SanInit);
         }
         else
         {
