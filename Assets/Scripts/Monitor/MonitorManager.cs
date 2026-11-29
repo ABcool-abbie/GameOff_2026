@@ -41,6 +41,10 @@ public class MonitorManager : MonoBehaviour
         if (keyboard.aKey.wasPressedThisFrame)
             ShowView((currentView - 1 + ViewCount) % ViewCount);
     }
+    public void ShowCamera(int cameraIndex)
+    {
+        ShowView(cameraIndex + 1);
+    }
 
     private void ShowView(int index)
     {

@@ -24,7 +24,7 @@ public class MonitorLamp : MonoBehaviour
     {
         if (interval > 0f)
         {
-            timer += Time.deltaTime;
+            timer += Time.unscaledDeltaTime;
             if (timer >= interval)
             {
                 timer = 0f;

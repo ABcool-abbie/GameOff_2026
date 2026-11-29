@@ -32,6 +32,7 @@ public class MonsterBookUI : MonoBehaviour
     private enum BookPage { Monsters, Tutorial }
     private BookPage currentPage = BookPage.Monsters;
     private int currentPageIndex = 0;
+    public bool PagingLocked { get; set; }
     #endregion
 
 
@@ -120,6 +121,7 @@ public class MonsterBookUI : MonoBehaviour
     private void Update()
     {
         if (!BookToggle.IsOpen) return;
+        if (PagingLocked) return;
         if (currentPage != BookPage.Monsters) return;
         if (Keyboard.current == null) return;
 
@@ -157,6 +159,26 @@ public class MonsterBookUI : MonoBehaviour
         nextBtn.SetActive(total > 1);
 
         pageText.text = (currentPageIndex + 1) + "/" + total;
+    }
+
+    public void SetEntry(MonsterConfig monster)
+    {
+        if (entries == null) return;
+        for (int i = 0; i < entries.Length; i++)
+        {
+            if (entries[i] != null && entries[i].monster == monster)
+            {
+                currentPageIndex = i;
+                currentPage = BookPage.Monsters;
+                return;
+            }
+        }
+    }
+
+    public RectTransform GetEventRow(int index)
+    {
+        if (eventRows == null || index < 0 || index >= eventRows.Length) return null;
+        return eventRows[index].transform as RectTransform;
     }
     #endregion
 }

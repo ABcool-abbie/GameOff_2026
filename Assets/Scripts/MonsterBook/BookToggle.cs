@@ -13,6 +13,7 @@ public class BookToggle : SingletonBehaviour<BookToggle>
 
     #region STATE
     public static bool IsOpen { get; private set; }
+    public bool Locked { get; set; }
     #endregion
     protected override void Init()
     {
@@ -47,7 +48,7 @@ public class BookToggle : SingletonBehaviour<BookToggle>
 
     public void Open()
     {
-        if (IsOpen || PauseMenu.IsOpen) return;
+        if (IsOpen || PauseMenu.IsOpen || Locked) return;
         PauseHelper.Pause(this);
 
         book.SetActive(true);
@@ -56,7 +57,7 @@ public class BookToggle : SingletonBehaviour<BookToggle>
 
     public void Close()
     {
-        if (!IsOpen) return;
+        if (!IsOpen || Locked) return;
         PauseHelper.Resume(this);
 
         book.SetActive(false);
