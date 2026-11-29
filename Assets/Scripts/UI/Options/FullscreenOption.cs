@@ -10,6 +10,9 @@ public class FullscreenOption : MonoBehaviour
     [SerializeField] private TMP_Text valueText;
     [SerializeField] private string onText = "ON";
     [SerializeField] private string offText = "OFF";
+
+    [SerializeField] private int windowWidth = 1280;
+    [SerializeField] private int windowHeight = 720;
     #endregion
 
     #region STATE
@@ -40,12 +43,18 @@ public class FullscreenOption : MonoBehaviour
     public void Toggle()
     {
         isFullscreen = !isFullscreen;
-        Screen.fullScreen = isFullscreen;
+
+        if (isFullscreen)
+            Screen.SetResolution(Screen.currentResolution.width, Screen.currentResolution.height, FullScreenMode.FullScreenWindow);
+        else
+            Screen.SetResolution(windowWidth, windowHeight, FullScreenMode.Windowed);
+
         ShowValue(isFullscreen);
     }
 
     private void ShowValue(bool on)
     {
+        if (valueText == null) return;
         valueText.text = on ? onText : offText;
     }
     #endregion
