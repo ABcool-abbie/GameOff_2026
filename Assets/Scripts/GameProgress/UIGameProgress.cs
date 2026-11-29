@@ -74,6 +74,7 @@ public class UIGameProgress : MonoBehaviour
         {
             SaveDataContainer.Instance.CurrentData.Result = gameProgress.State;
             SaveDataContainer.Instance.SaveCurrentData();
+            SaveDataContainer.Instance.CurrentData.ResultSan = gameProgress.CurrentSan;
             UILoading.Instance.Load(SceneNames.Settlement, null);
             gameProgress.Done();
             return;
@@ -91,6 +92,7 @@ public class UIGameProgress : MonoBehaviour
             return;
         SaveDataContainer.Instance.CurrentData.Result = GameProgress.GameProgressState.ResultSuccess;
         SaveDataContainer.Instance.CurrentData.san = gameProgress.CurrentSan;
+        SaveDataContainer.Instance.CurrentData.ResultSan = gameProgress.CurrentSan;
         SaveDataContainer.Instance.CurrentData.day++;
         SaveDataContainer.Instance.SaveCurrentData();
         UILoading.Instance.Load(SceneNames.Settlement, null);

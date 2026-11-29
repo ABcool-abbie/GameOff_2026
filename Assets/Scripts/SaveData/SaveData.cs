@@ -43,6 +43,7 @@ public class SaveData
     public List<BookUnlock> bookUnlocks;
 
     public GameProgress.GameProgressState Result { get; internal set; }
+    public int ResultSan { get; internal set; }
 
     internal static SaveData New(GameProgressConfig config)
     {

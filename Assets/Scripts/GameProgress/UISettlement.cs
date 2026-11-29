@@ -82,7 +82,7 @@ public class UISettlement : MonoBehaviour
             audioFailed.Play();
         }
 
-        int idxStatus = Mathf.Clamp(SaveDataContainer.Instance.CurrentData.san, 0, sprites.Length - 1);
+        int idxStatus = Mathf.Clamp(SaveDataContainer.Instance.CurrentData.ResultSan, 0, sprites.Length - 1);
         imgStatus.sprite = sprites[idxStatus];
 
         btnContinue.gameObject.SetActive(SaveDataContainer.Instance.CurrentData.Result == GameProgress.GameProgressState.ResultSuccess);
