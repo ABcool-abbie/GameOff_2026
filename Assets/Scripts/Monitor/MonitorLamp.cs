@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Rendering;
 using UnityEngine.UI;
 
 [RequireComponent(typeof(Image))]
@@ -11,6 +12,8 @@ public class MonitorLamp : MonoBehaviour
     private float interval;
     private float timer;
     private bool lit = true;
+    private AudioSource beepSource;
+    private bool beep;
 
     [ContextMenu("Test Blink")]
     private void TestBlink() => SetBlink(Color.red, 0.2f);
@@ -18,6 +21,7 @@ public class MonitorLamp : MonoBehaviour
     private void Awake()
     {
         image = GetComponent<Image>();
+        beepSource = GetComponent<AudioSource>();
     }
 
     private void Update()
@@ -29,6 +33,9 @@ public class MonitorLamp : MonoBehaviour
             {
                 timer = 0f;
                 lit = !lit;
+
+                if (lit && beep && beepSource != null && !PauseHelper.IsPaused)
+                    beepSource.Play();
             }
         }
 
@@ -42,12 +49,14 @@ public class MonitorLamp : MonoBehaviour
         color = c;
         interval = 0f;
         lit = true;
+        beep = false;
     }
 
-    public void SetBlink(Color c, float blinkInterval)
+    public void SetBlink(Color c, float blinkInterval, bool withBeep = false)
     {
         color = c;
         interval = Mathf.Max(0.03f, blinkInterval);
+        beep = withBeep;
     }
 
 }

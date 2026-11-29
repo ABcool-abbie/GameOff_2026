@@ -13,32 +13,32 @@ MonoBehaviour:
   m_Name: Day 5
   m_EditorClassIdentifier: Assembly-CSharp::DialogConfig
   dialogs:
-  - Speaker: Me
+  - Speaker: You
     Speaches:
     - "I think I\u2019ve encountered just about every possible creature anomaly by
       now, haven\u2019t I?"
     SpriteIdxes: 
-  - Speaker: 
+  - Speaker: "\u25A0\u25A0"
     Speaches:
     - "Who knows? But it seems they\u2019ve taken quite a liking to you."
     SpriteIdxes: 00000000
-  - Speaker: Me
+  - Speaker: You
     Speaches:
     - "Really? Aside from feeling a little exhausted from working night shifts, I
       think I\u2019m doing pretty well! Just two more days until I\u2019m officially
       hired. I\u2019m kind of excited!"
     SpriteIdxes: 
-  - Speaker: 
+  - Speaker: "\u25A0\u25A0"
     Speaches:
     - "I\u2019m excited for you, too! You\u2019re one of the most promising applicants
       I\u2019ve ever met. You have to pass, alright? Otherwise\u2026 I might find
       myself missing you from time to time."
     SpriteIdxes: 00000000
-  - Speaker: Me
+  - Speaker: You
     Speaches:
     - "Aww! You\u2019re so nice!"
     SpriteIdxes: 
-  - Speaker: 
+  - Speaker: "\u25A0\u25A0"
     Speaches:
     - "(The receptionist\u2019s smile slowly fades.) "
     - "\u2026"

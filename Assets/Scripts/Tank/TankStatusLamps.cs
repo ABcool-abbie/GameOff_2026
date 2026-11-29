@@ -53,7 +53,7 @@ public class TankStatusLamps : MonoBehaviour
         {
             float ratio = (float)health.Hp / health.MaxHp;
             float interval = Mathf.Lerp(damageBlinkFastest, damageBlinkSlowest, ratio);
-            hpLamp.SetBlink(damageColor, interval);
+            hpLamp.SetBlink(damageColor, interval, true);
         }
         else if (delta > 0 && health.Hp < health.MaxHp)
         {
@@ -74,7 +74,7 @@ public class TankStatusLamps : MonoBehaviour
         if (urgent != null)
         {
             float interval = Mathf.Lerp(monsterBlinkFastest, monsterBlinkSlowest, urgent.TimeLeftRatio);
-            monsterLamp.SetBlink(monsterColor, interval);
+            monsterLamp.SetBlink(monsterColor, interval, true); 
             return;
         }
 

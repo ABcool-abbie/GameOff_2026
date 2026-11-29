@@ -13,20 +13,20 @@ MonoBehaviour:
   m_Name: Day 7
   m_EditorClassIdentifier: Assembly-CSharp::DialogConfig
   dialogs:
-  - Speaker: Me
+  - Speaker: You
     Speaches:
     - "It\u2019s the last day! Finally!!!"
     SpriteIdxes: 
-  - Speaker: 
+  - Speaker: "\u25A0\u25A0"
     Speaches:
     - "Yes, you\u2019ve done very well."
     SpriteIdxes: 00000000
-  - Speaker: Me
+  - Speaker: You
     Speaches:
     - "Life has always been so good to me! And so have you! You\u2019re such a nice
       person! Once I become a full-time employee, I\u2019ll buy you a coffee!"
     SpriteIdxes: 
-  - Speaker: 
+  - Speaker: "\u25A0\u25A0"
     Speaches:
     - "\u2026"
     - "I\u2019d like that. Looking forward to tomorrow morning\u2019s coffee!"
