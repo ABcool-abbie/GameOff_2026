@@ -31,7 +31,7 @@ MonoBehaviour:
     - type: 5
       param0: 0
     - type: 4
-      param0: 1
+      param0: 0
   - behaviour: 12
     damage: 2
     solveMethod:
