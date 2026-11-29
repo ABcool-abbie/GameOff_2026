@@ -785,6 +785,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: UISettlement
       objectReference: {fileID: 0}
+    - target: {fileID: 1342724405585067870, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_text
+      value: The sun is up. They're quiet... for now...
+      objectReference: {fileID: 0}
+    - target: {fileID: 1342724405585067870, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_lineSpacing
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1342724405585067870, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2457213533704266001, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -813,26 +825,114 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3338678516271823420, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3643374689651573820, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: m_SizeDelta.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3643374689651573820, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0.000015258789
+      objectReference: {fileID: 0}
+    - target: {fileID: 4798714809923004995, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 128.62
+      objectReference: {fileID: 0}
+    - target: {fileID: 4798714809923004995, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 302.78998
+      objectReference: {fileID: 0}
+    - target: {fileID: 5263515324552763468, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5263515324552763468, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5263515324552763468, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5586770756040821336, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_text
+      value: SHIFT COMPLETE
+      objectReference: {fileID: 0}
+    - target: {fileID: 5586770756040821336, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_fontSize
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 5586770756040821336, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_TextWrappingMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5586770756040821336, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: strFinal
+      value: THE NIGHT SHIFT IS YOURS
+      objectReference: {fileID: 0}
+    - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: strSuccess
+      value: SHIFT COMPLETE
       objectReference: {fileID: 0}
     - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: audioFailed
       value: 
       objectReference: {fileID: 624824213}
     - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: strSubFinal
+      value: Someday, someone new will read your notes.
+      objectReference: {fileID: 0}
+    - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: audioSuccess
       value: 
       objectReference: {fileID: 624824214}
+    - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: strDeadOfFish
+      value: CONTRACT TERMINATED
+      objectReference: {fileID: 0}
+    - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: strSubSuccess
+      value: The sun is up. They're quiet... for now...
+      objectReference: {fileID: 0}
+    - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: strRanOutOfSan
+      value: LURED
+      objectReference: {fileID: 0}
     - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: spriteRendererBG
       value: 
       objectReference: {fileID: 1285060994}
     - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: strSubDeadOfFish
+      value: The fish didn't make it. Neither did your job.
+      objectReference: {fileID: 0}
+    - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: strSubRanOutOfSan
+      value: Another name crossed off the roster.
+      objectReference: {fileID: 0}
+    - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: spriteRendererResultBG
       value: 
       objectReference: {fileID: 862453991}
+    - target: {fileID: 8115979476206200243, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 605.22
+      objectReference: {fileID: 0}
+    - target: {fileID: 8115979476206200243, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 114.59
+      objectReference: {fileID: 0}
+    - target: {fileID: 8115979476206200243, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -545.8296
+      objectReference: {fileID: 0}
     - target: {fileID: 8166628107028367062, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -912,6 +1012,38 @@ PrefabInstance:
     - target: {fileID: 8166628107028367062, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9046885428391212871, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9046885428391212871, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9046885428391212871, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9046885428391212871, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9046885428391212871, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 9046885428391212871, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 9046885428391212871, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -92
+      objectReference: {fileID: 0}
+    - target: {fileID: 9046885428391212871, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 329
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

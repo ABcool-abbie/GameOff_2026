@@ -23,11 +23,13 @@ public class UISettlement : MonoBehaviour
     [SerializeField] Sprite spriteRanOutOfSan;
 
     [SerializeField] private string strSuccess;
+    [SerializeField] private string strFinal;
     [SerializeField] private string strRanOutOfSan;
     [SerializeField] private string strDeadOfFish;
     [SerializeField] private string strSubSuccess;
     [SerializeField] private string strSubRanOutOfSan;
     [SerializeField] private string strSubDeadOfFish;
+    [SerializeField] private string strSubFinal;
     [SerializeField] private Sprite[] sprites;
 
     [SerializeField] AudioSource audioSuccess;
@@ -49,7 +51,11 @@ public class UISettlement : MonoBehaviour
             data.day = 7;
         }
 
-        txtDay.text = $"day{SaveDataContainer.Instance.CurrentData.day}";
+        //BBR: fix fail = day0 not day1
+        var cur = SaveDataContainer.Instance.CurrentData;
+        int shownDay = cur.Result == GameProgress.GameProgressState.ResultSuccess ? cur.day : cur.day + 1;
+        txtDay.text = $"DAY 0{shownDay}";
+
         txtStatus.text = SaveDataContainer.Instance.CurrentData.Result switch
         {
             GameProgress.GameProgressState.ResultSuccess => strSuccess,
@@ -65,8 +71,9 @@ public class UISettlement : MonoBehaviour
         };
         if (SaveDataContainer.Instance.CurrentData.Result == GameProgress.GameProgressState.ResultSuccess)
         {
-            txtStatusSub.text = SaveDataContainer.Instance.CurrentData.day == GameConfigContainer.Instance.Config.dayConfigs.Count() 
-                ? strSubSuccess : "";
+            bool isFinal = SaveDataContainer.Instance.CurrentData.day == GameConfigContainer.Instance.Config.dayConfigs.Count();
+            txtStatus.text = isFinal ? strFinal : strSuccess;
+            txtStatusSub.text = isFinal ? strSubFinal : strSubSuccess;
 
             audioSuccess.Play();
         }
@@ -125,7 +132,7 @@ public class UISettlement : MonoBehaviour
         // gameProgress.OnDayFinished -= RefreshUI;
 
         btnContinue.onClick.RemoveListener(OnContinue);
-        btnRetry.onClick.AddListener(OnContinue);
+        btnRetry.onClick.RemoveListener(OnContinue); //BBR
         btnMenu.onClick.RemoveListener(OnMenu);
     }
 
