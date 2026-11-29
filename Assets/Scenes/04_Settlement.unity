@@ -891,7 +891,8 @@ PrefabInstance:
       objectReference: {fileID: 624824213}
     - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: strSubFinal
-      value: Someday, someone new will read your notes.
+      value: "Welcome to the night shift\u2026Someday, someone new will read your
+        notes..."
       objectReference: {fileID: 0}
     - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: audioSuccess
