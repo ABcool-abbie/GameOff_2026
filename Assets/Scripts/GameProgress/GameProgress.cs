@@ -294,4 +294,16 @@ public class GameProgress : SingletonBehaviour<GameProgress>
         record.monisterIdxBehaviourAppears.Add(idxBehaviour);
         data.records[Day] = record;
     }
+
+    // BBR: tutorial gives the player a breather: push every monster that hasn't appeared yet
+    internal void DelayUpcomingMonsters(float seconds)
+    {
+        if (abnormalConfigs == null) return;
+        for (int i = 0; i < abnormalConfigs.Length; ++i)
+        {
+            if (abnormalConfigs[i].instance != null) continue; // already out
+            abnormalConfigs[i].appearTime += seconds;
+            abnormalConfigs[i].eventTime += seconds;
+        }
+    }
 }

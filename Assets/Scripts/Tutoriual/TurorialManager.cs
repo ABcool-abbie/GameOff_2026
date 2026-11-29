@@ -36,6 +36,10 @@ public class TurorialManager : MonoBehaviour
     [SerializeField, TextArea] private string soundOffText;
     [SerializeField, TextArea] private string tempNormalText;
     [SerializeField, TextArea] private string goodLuckText;
+
+    [SerializeField] private GameProgress game;
+    [SerializeField] private float graceAfterTutorial = 15f;
+
     #endregion
 
     #region STATE
@@ -161,6 +165,7 @@ public class TurorialManager : MonoBehaviour
         yield return Step(soundText, soundButton, () => tank.SoundOn);
 
         //9. show the lamp
+        if (game != null) game.DelayUpcomingMonsters(graceAfterTutorial);
         PauseHelper.Resume(this);
         yield return Step(lampText, monsterLamp,
             () => monster == null || monster.State != MonsterState.Wondering);
