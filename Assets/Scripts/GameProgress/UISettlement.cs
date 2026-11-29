@@ -30,6 +30,9 @@ public class UISettlement : MonoBehaviour
     [SerializeField] private string strSubDeadOfFish;
     [SerializeField] private Sprite[] sprites;
 
+    [SerializeField] AudioSource audioSuccess;
+    [SerializeField] AudioSource audioFailed;
+
     void Start()
     {
         container.gameObject.SetActive(false);
@@ -42,7 +45,7 @@ public class UISettlement : MonoBehaviour
         if (data == null)
         {
             data = SaveDataContainer.Instance.LoadOrNewCurrentData(0, true);
-            data.Result = GameProgress.GameProgressState._Finished;
+            data.Result = GameProgress.GameProgressState.ResultDeadOfFish;
             data.day = 7;
         }
 
@@ -64,6 +67,12 @@ public class UISettlement : MonoBehaviour
         {
             txtStatusSub.text = SaveDataContainer.Instance.CurrentData.day == GameConfigContainer.Instance.Config.dayConfigs.Count() 
                 ? strSubSuccess : "";
+
+            audioSuccess.Play();
+        }
+        else
+        {
+            audioFailed.Play();
         }
 
         int idxStatus = Mathf.Clamp(SaveDataContainer.Instance.CurrentData.san, 0, sprites.Length - 1);

@@ -20,6 +20,8 @@ public class UIDialogue_GameFinished : MonoBehaviour, IPointerClickHandler
     [SerializeField] Image imageGameFinished;
 
     [SerializeField] DialogConfig _config;
+    [SerializeField] AudioSource audioSuccess;
+
     private TweenerCore<string, string, StringOptions> _curTween;
     private bool _isContinue;
     private bool _hasDialogue;
@@ -100,6 +102,7 @@ public class UIDialogue_GameFinished : MonoBehaviour, IPointerClickHandler
         container.gameObject.SetActive(false);
 
         imageGameFinished.gameObject.SetActive(true);
+        audioSuccess.Play();
         yield return canvasGroup.DOFade(1f, 1f).WaitForCompletion();
 
         // in this sacred momnent, player is not allow to continue after waiting for 5s.

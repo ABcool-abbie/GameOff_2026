@@ -180,6 +180,16 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 65d909f19e8b6a44aa0238471ba181d2, type: 3}
+--- !u!82 &624824213 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 5632246887247294632, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+  m_PrefabInstance: {fileID: 3274139435776439567}
+  m_PrefabAsset: {fileID: 0}
+--- !u!82 &624824214 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 6007411362438472507, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+  m_PrefabInstance: {fileID: 3274139435776439567}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &703088256
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -807,18 +817,14 @@ PrefabInstance:
       propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5263515324552763468, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
-      propertyPath: m_AnchorMax.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5263515324552763468, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5263515324552763468, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 0
-      objectReference: {fileID: 0}
+    - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: audioFailed
+      value: 
+      objectReference: {fileID: 624824213}
+    - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: audioSuccess
+      value: 
+      objectReference: {fileID: 624824214}
     - target: {fileID: 5632383394041188471, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: spriteRendererBG
       value: 
