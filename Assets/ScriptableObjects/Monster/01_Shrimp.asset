@@ -24,12 +24,12 @@ MonoBehaviour:
     - type: 4
       param0: 0
     - type: 0
-      param0: 3
+      param0: 4
   - behaviour: 21
     damage: 1
     solveMethod:
     - type: 0
-      param0: 3
+      param0: 4
     - type: 4
       param0: 2
   - behaviour: 22

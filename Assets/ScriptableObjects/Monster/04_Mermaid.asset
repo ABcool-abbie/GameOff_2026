@@ -38,5 +38,5 @@ MonoBehaviour:
     - type: 3
       param0: 1
     - type: 0
-      param0: 2
+      param0: 3
   bookEntry: {fileID: 11400000, guid: 9623aa9af3461954fa9ce27e4645a6ec, type: 2}
