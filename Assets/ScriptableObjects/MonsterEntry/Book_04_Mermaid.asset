@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MonsterBookEntry
   monster: {fileID: 11400000, guid: 409a415b98543bb44b72796d1b98d5ef, type: 2}
   danger: 5
-  background: 'The hollow shell of a mermaid. Residual thoughts drive her to keep
-    singing to hunt.
+  background: '[PROFILE]  The hollow shell of a mermaid. What''s left of her mind
+    still sings, and still hunts.
 
-    
+
 
 '
   events:

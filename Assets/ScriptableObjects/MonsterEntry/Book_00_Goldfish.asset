@@ -14,7 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MonsterBookEntry
   monster: {fileID: 11400000, guid: 10b9f83c8872bc0448761357ea995a41, type: 2}
   danger: 2
-  background: A radiation mutant covered in tumors. Touching it causes instant pustules.
+  background: '[PROFILE]  A radiation mutant covered in tumors. Touching it causes
+    instant pustules.'
   events:
   - icon: {fileID: 4896740338774906726, guid: bdeccfd7b34bea640902c191c309eff2, type: 3}
     appearance: '[Thick foam carries danger.]'

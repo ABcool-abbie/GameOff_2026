@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MonsterBookEntry
   monster: {fileID: 11400000, guid: b50c582cf3168c8489a5085c02512d4f, type: 2}
   danger: 5
-  background: A giant white deep-sea entity. Unrecorded in human history for a long
-    time, its age is unknown. It enjoys striking glass and the shock of electricity.
+  background: '[PROFILE]  A giant white deep-sea entity of unknown age. It likes
+    knocking on glass, and the jolt of electricity.'
   events:
   - icon: {fileID: -1980826321857470595, guid: 736beeee805c32148b70ccc2e9c574bc, type: 3}
     appearance: '[Suffocating black tide.]'
