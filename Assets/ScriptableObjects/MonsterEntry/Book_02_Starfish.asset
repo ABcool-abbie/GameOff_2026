@@ -21,11 +21,11 @@ MonoBehaviour:
     appearance: '[The ever-present gaze.]'
     solutionLines:
     - It hates being watched. Don't stay on one screen.
-    - A, D, A, D... don't let your fingers rest.
+    - Switch cameras. Don't let it catch your eye.
     lockedLines:
     - "It hates \u25A0\u25A0\u25A0\u25A0\u25A0\u25A0. Don't \u25A0\u25A0\u25A0 one
       \u25A0\u25A0\u25A0."
-    - "\u25A0\u25A0\u25A0\u25A0... don't let your \u25A0\u25A0 rest."
+    - "\u25A0\u25A0\u25A0\u25A0\u25A0\u25A0. Don't let it \u25A0\u25A0 your \u25A0\u25A0."
   - icon: {fileID: 8609290392234125792, guid: 8ab2e0d82c4f0064387b1bf989d3c08f, type: 3}
     appearance: '[Look at me, human!]'
     solutionLines:
