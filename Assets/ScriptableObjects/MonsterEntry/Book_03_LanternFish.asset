@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MonsterBookEntry
   monster: {fileID: 11400000, guid: 6924da322d4476340b2c5cf3c2f2d545, type: 2}
   danger: 4
-  background: Has a mysterious glowing organ and many spines. It has evolved limbs
-    and crafts tools to hunt.
+  background: '[PROFILE]  Has a mysterious glowing organ and many spines. It has
+    evolved limbs and crafts tools to hunt.'
   events:
   - icon: {fileID: -7308702120603872120, guid: 68bcd5cd17e232342b0969f88b82dd59, type: 3}
     appearance: '[Anomalous flashing, prelude to attack.]'

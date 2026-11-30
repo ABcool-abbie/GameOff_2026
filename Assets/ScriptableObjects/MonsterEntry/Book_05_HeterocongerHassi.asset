@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MonsterBookEntry
   monster: {fileID: 11400000, guid: aaa54cd99a48cb54ebc7877de9918141, type: 2}
   danger: 4
-  background: An experimental breeding product. Travels in packs of five. Has only
-    one eye and carries neurotoxins.
+  background: '[PROFILE]  An experimental breeding product. Travels in packs of five.
+    Has only one eye and carries neurotoxins.'
   events:
   - icon: {fileID: -332543644476275048, guid: 58f8e13c2d7d6994ba71e579a333b14d, type: 3}
     appearance: '[When order collapses.]'

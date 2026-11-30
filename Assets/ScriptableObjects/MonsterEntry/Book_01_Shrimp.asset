@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MonsterBookEntry
   monster: {fileID: 11400000, guid: 3ccce1bb861409a4c9747aa21c2de14e, type: 2}
   danger: 3
-  background: '[PROFILE] A shrimp in its breeding phase, covered in eggs. Once attached,
+  background: '[PROFILE]  A shrimp in its breeding phase, covered in eggs. Once attached,
     the eggs hatch inside the host.'
   events:
   - icon: {fileID: -2413888993020500870, guid: ebba21a314d66cc41a13ec35f57ef7aa, type: 3}

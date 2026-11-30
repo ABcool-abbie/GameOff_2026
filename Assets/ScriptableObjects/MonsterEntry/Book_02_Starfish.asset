@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MonsterBookEntry
   monster: {fileID: 11400000, guid: 69dea81c810050f40bd352f990990a90, type: 2}
   danger: 3
-  background: A variant of an ancient creature with many eyes. Do not make eye contact,
-    or you will fall into a nightmare.
+  background: '[PROFILE]  A variant of an ancient creature with many eyes. Meet its
+    gaze and you''ll never wake up.'
   events:
   - icon: {fileID: -1955155378064326011, guid: 0e18d3b06c66d674086dafc863678841, type: 3}
     appearance: '[The ever-present gaze.]'
