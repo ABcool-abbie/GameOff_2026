@@ -781,6 +781,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 52638048342532736, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_text
+      value: TRY AGAIN
+      objectReference: {fileID: 0}
     - target: {fileID: 150348181462035655, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: m_Name
       value: UISettlement
@@ -797,6 +801,10 @@ PrefabInstance:
     - target: {fileID: 1342724405585067870, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: m_HorizontalAlignment
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1703171149009340381, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_text
+      value: NEXT SHIFT
       objectReference: {fileID: 0}
     - target: {fileID: 2457213533704266001, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: m_AnchorMax.y
@@ -1026,6 +1034,10 @@ PrefabInstance:
     - target: {fileID: 8166628107028367062, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8952669688088771985, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
+      propertyPath: m_text
+      value: CLOCK OUT
       objectReference: {fileID: 0}
     - target: {fileID: 9046885428391212871, guid: 2472a9cfaae3f744f9a58f977df2b958, type: 3}
       propertyPath: m_AnchorMax.x
