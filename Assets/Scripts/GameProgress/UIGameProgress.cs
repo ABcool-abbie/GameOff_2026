@@ -42,10 +42,10 @@ public class UIGameProgress : MonoBehaviour
         gameProgress.OnSanChanged += RefreshUI;
         gameProgress.OnStateChanged += RefreshUI;
 
-        var data = SaveDataContainer.Instance.CurrentData;
-        if (data == null)
-            data = SaveDataContainer.Instance.LoadOrNewCurrentData(0, true);
-        // gameProgress.Register(Debug.Instance);
+        // var data = SaveDataContainer.Instance.CurrentData;
+        // if (data == null)
+        //     data = SaveDataContainer.Instance.LoadOrNewCurrentData(0, true);
+        var data = SaveDataContainer.Instance.LoadOrNewCurrentData(0, false);
         src = new GameEventSource();
         gameProgress.Register(src);
         gameProgress.StartGame(data);
