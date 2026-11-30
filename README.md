@@ -68,8 +68,6 @@ All art and code, and part of the sound effects,
 were made by the LURE team (see the credits in the game).
 
 ### Sound Effects
-
-SOUND EFFECTS
 - www.pixabay.com 
 
 ---
